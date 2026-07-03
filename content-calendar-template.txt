@@ -1,0 +1,54 @@
+DATE	PLATFORM	CONTENT TYPE	PRIMARY PERSONA	SECONDARY PERSONA	HEADLINE	LONG-FORM DRAFT (EXCERPT)	SHORT-FORM SNIPPET	CALL-TO-ACTION	NOTES
+2026-07-06	Instagram	Short-Form	[Persona A – e.g., Ambitious Creator]	[Persona B – e.g., Side-Hustle Entrepreneur]	5 Things No One Tells You About Building a Personal Brand	Building a personal brand feels exciting until you hit week three and wonder why no one is watching. The truth is, most creators skip the foundation — a clear niche, a consistent voice, and a content system that works while they sleep. In this post we break down the five truths the gurus leave out, and what to do instead.	Nobody warns you that personal branding is 80% systems and 20% content. Here are 5 things I wish I knew earlier. 👇	Save this post + follow for the full breakdown	Pair with a Reel carousel; repurpose excerpt as email intro
+2026-07-07	LinkedIn	Long-Form	[Persona A – e.g., Ambitious Creator]	[Persona B – e.g., Side-Hustle Entrepreneur]	Why Your Content Strategy Is Failing (And the Fix Nobody Talks About)	Most content strategies fail not because of bad ideas, but because of inconsistent execution. After auditing dozens of personal-brand accounts, one pattern emerges: creators plan in bursts and publish in droughts. The solution is a rolling 90-day calendar with built-in buffer weeks, batching sessions, and platform-specific repurposing rules. Here is the exact framework we use to maintain a 3-long / 5-short weekly cadence without burnout.	Your content strategy isn't broken — your system is. The fix is simpler than you think. (Thread 🧵)	Read the full article — link in comments	Pin as a featured post; ideal for lead-magnet funnel entry point
+2026-07-09	TikTok	Short-Form	[Persona A – e.g., Ambitious Creator]	[Persona B – e.g., Side-Hustle Entrepreneur]	POV: You Finally Have a Content Calendar That Actually Works	Picture this: it's Sunday evening, your week is already planned, your captions are written, and your graphics are queued. That's not a fantasy — that's what a proper content system gives you. We built this template after three months of testing what posting frequencies actually move the needle on small accounts.	POV: You open Monday morning and EVERYTHING is already scheduled. Here's the system. ⬇️	Comment "CALENDAR" and I'll DM you the free template link	Hook in first 2 seconds; use on-screen text overlay
+2026-07-10	Blog	Long-Form	[Persona A – e.g., Ambitious Creator]	[Persona B – e.g., Side-Hustle Entrepreneur]	The 90-Day Personal Brand Roadmap: From Zero to Consistent Creator	Week one feels electric. Week four feels impossible. The creators who make it past month two share one trait: they stopped relying on motivation and started relying on a documented system. This 90-day roadmap walks you through phase one (foundation), phase two (momentum), and phase three (monetisation) — with content types, platform assignments, and weekly review checkpoints built in.	Most people quit personal branding by week 5. The ones who don't? They have a 90-day roadmap. Here's exactly what it looks like.	Download the full 90-day template — link below	SEO target keyword: "90-day personal brand plan"; add internal links
+2026-07-11	Instagram	Short-Form	[Persona A – e.g., Ambitious Creator]	[Persona B – e.g., Side-Hustle Entrepreneur]	The Content Batching Method That Saves 6 Hours a Week	Batching content isn't about working harder — it's about working in focused sprints so the rest of your week stays clear. The method: one 3-hour session for long-form drafts, one 2-hour session for short-form cuts and graphics, and one 1-hour session for scheduling and engagement replies. Six hours total. Everything planned. Nothing scrambled.	I went from posting "when I remembered" to batching everything in 6 hours a week. The exact method: 🧵	Try the batching method this week — save this as your reminder	Stories follow-up with poll: "Do you batch your content?"; repurpose as LinkedIn carousel
+
+
+================================================================================
+POSTING FREQUENCY GUIDELINES (90-DAY SCHEDULE)
+================================================================================
+
+Total Duration  : 13 weeks (approx. 91 days)
+Long-Form Posts : 3 per week × 13 weeks = 39 posts
+                  Recommended platforms: LinkedIn, Blog, YouTube (script)
+Short-Form Posts: 5 per week × 13 weeks = 65 posts
+                  Recommended platforms: Instagram, TikTok, X/Twitter, Threads
+Total Posts     : 104 pieces of content across the 3-month period
+
+Suggested Weekly Rhythm:
+  Mon — Short-Form  (Instagram Reel or TikTok)
+  Tue — Long-Form   (LinkedIn Article or Blog Post)
+  Wed — Short-Form  (Instagram Carousel or X Thread)
+  Thu — Long-Form   (Blog Deep-Dive or Newsletter)
+  Fri — Short-Form  (TikTok or Threads)
+  Sat — Short-Form  (Instagram Story Series)
+  Sun — Long-Form   (LinkedIn Thought-Leadership post)
+
+
+================================================================================
+CUSTOMISATION GUIDE — HOW TO FILL IN THE REMAINING ROWS
+================================================================================
+
+• PERSONAS: Replace "[Persona A]" with your primary audience archetype (e.g., "Freelance Designer, 28–38, revenue-focused") and "[Persona B]" with your secondary archetype (e.g., "Corporate-to-Creator, 30–45, community-focused"). Every headline and CTA should speak directly to one of these two profiles — note which one in the persona column so you can audit balance monthly.
+
+• DATES: In Google Sheets, enter the first date in cell A2, then use =A2+1 in A3 and drag down. Skip rows for publishing gaps or buffer days by inserting blank rows with a "Buffer / Rest" note in the NOTES column.
+
+• CONTENT TYPE CONSISTENCY: Use a drop-down list (Data → Data Validation → List of items: "Long-Form,Short-Form") in column C to enforce consistent values and enable filtering by type.
+
+• PLATFORM ROTATION: Use Data Validation in column B with the list "Instagram,LinkedIn,TikTok,Blog,X/Twitter,Threads,YouTube,Newsletter" to prevent typos and enable pivot-table reporting by platform.
+
+• HEADLINES: Write headlines in the format [Number/Power Word] + [Specific Benefit] + [For Whom / Time Frame]. Examples: "3 Pricing Mistakes Killing Your Etsy Sales" or "How I Grew to 10K Followers in 60 Days Without Ads."
+
+• REPURPOSING: Use the NOTES column to flag repurposing instructions (e.g., "cut clip 0:30–1:10 for Reel", "turn H2 headers into carousel slides", "excerpt = email subject line"). This turns one long-form post into 3–5 short-form assets with no extra brainstorming.
+
+• CTAs: Rotate through four CTA types to avoid audience fatigue — (1) Save/Bookmark, (2) Comment a keyword, (3) Click the link, (4) Share with someone. Log which CTA you used in the NOTES field and audit monthly to see which drives the most engagement.
+
+• GOOGLE SHEETS FORMULAS (QUICK REFERENCE):
+    Auto-date sequence  : =A2+1  (drag down column A from your start date)
+    Count Long-Form     : =COUNTIF(C:C,"Long-Form")
+    Count by Platform   : =COUNTIF(B:B,"Instagram")
+    Highlight overdue   : Conditional Formatting → Custom formula → =AND(A2<TODAY(),E2="")
+                          (highlights rows where date has passed and Headline is still empty)
+    Weekly post counter : =SUMPRODUCT((WEEKNUM(A2:A92)=WEEKNUM(TODAY()))*(C2:C92="Long-Form"))
