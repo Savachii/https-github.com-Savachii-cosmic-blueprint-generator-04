@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+/*
+ * Compass design tokens.
+ * Source of truth: docs/compass-design-system-brief.md (Sections 3, 4, 5).
+ * Every screen inherits these. Do not restate raw hex values in components;
+ * use the token utilities (bg-paper, text-ink, border-hairline, ...).
+ */
+@theme {
+  /* ---- Colour (brief Section 3) ---- */
+  --color-ink: #17332f; /* deep pine-teal: primary text, headers, primary buttons */
+  --color-ink-70: rgb(23 51 47 / 0.7); /* softened ink for long body passages */
+  --color-paper: #f3f4f1; /* warm-neutral background canvas */
+  --color-surface: #fcfcfa; /* card and panel surface */
+  --color-found: #2f8f63; /* forest-emerald: money recovered, confirmed positive */
+  --color-attention: #c8842d; /* honey-amber: findings worth a look, non-alarmist */
+  --color-muted: #5b6b66; /* teal-tinged slate: secondary text, captions, metadata */
+  --color-severe: #b0472f; /* muted brick-clay: genuine high-severity only, rare by design */
+  --color-hairline: #e2e4df; /* borders, dividers, table rules */
+
+  /* Tint surfaces for tags and quiet emphasis (colour never carries meaning alone) */
+  --color-found-tint: #e6f1ea;
+  --color-attention-tint: #f8efe0;
+  --color-severe-tint: #f6e9e5;
+  --color-neutral-tint: #eceeeb;
+
+  /* ---- Typography (brief Section 4) ---- */
+  --font-display: var(--font-fraunces), "Fraunces", Georgia, serif;
+  --font-sans: var(--font-plex-sans), "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Type scale against a 17px root. Nothing below 15px anywhere. */
+  --text-display: clamp(2.353rem, 1.9rem + 1.6vw, 3.059rem); /* 40-52px, Fraunces */
+  --text-display--line-height: 1.12;
+  --text-h1: 1.7647rem; /* 30px, Fraunces 500 */
+  --text-h1--line-height: 1.2;
+  --text-h2: 1.3529rem; /* 23px, Fraunces 500 */
+  --text-h2--line-height: 1.25;
+  --text-h3: 1.1176rem; /* 19px, Plex Sans 600 */
+  --text-h3--line-height: 1.35;
+  --text-body-l: 1.0588rem; /* 18px, primary reading text */
+  --text-body-l--line-height: 1.6;
+  --text-body: 1rem; /* 17px, default interface text */
+  --text-body--line-height: 1.55;
+  --text-caption: 0.8824rem; /* 15px, metadata and helper text, Muted colour */
+  --text-caption--line-height: 1.45;
+  --text-data: 1rem; /* 17px, Plex Mono, dollar amounts and ledger lines */
+  --text-data--line-height: 1.5;
+
+  /* ---- Radius (brief Section 5: friendly, not sharp) ---- */
+  --radius-field: 10px; /* inputs, buttons */
+  --radius-card: 12px; /* cards, panels */
+
+  /* ---- Elevation: the gentlest lift, cards group rather than cage ---- */
+  --shadow-lift: 0 1px 2px rgb(23 51 47 / 0.05), 0 2px 8px rgb(23 51 47 / 0.04);
+}
+
+/* Base type is deliberately large for the audience (brief Section 8). */
+html {
+  font-size: 17px;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--text-body--line-height);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ledger figures align into true columns wherever money appears. */
+.font-mono,
+code,
+kbd,
+samp {
+  font-variant-numeric: tabular-nums;
+}
+
+/*
+ * Visible keyboard focus on every interactive element (appendix Section 4).
+ * Emerald ring meets contrast on both paper and surface.
+ */
+:focus-visible {
+  outline: 2px solid var(--color-found);
+  outline-offset: 2px;
+}
+
+/* Reduced motion is respected globally (appendix Section 4). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
